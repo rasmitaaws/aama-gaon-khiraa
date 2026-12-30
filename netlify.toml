@@ -1,0 +1,7 @@
+# Netlify hosts the screens. Set API_URL in Netlify to the address of the Java backend.
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+[build.environment]
+  NODE_VERSION = "22"

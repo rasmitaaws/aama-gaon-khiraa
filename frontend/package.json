@@ -1,0 +1,6 @@
+{
+  "name": "fresh-milk-web", "version": "1.0.0", "private": true, "license": "MIT",
+  "scripts": { "build": "node build.mjs", "demo": "node build.mjs demo" },
+  "dependencies": { "react": "19.2.8", "react-dom": "19.2.8" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
